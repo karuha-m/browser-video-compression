@@ -1,0 +1,19 @@
+{
+  "name": "bvc-resumable-upload-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/page.js --bundle --format=esm --minify --outfile=public/page.js",
+    "lab": "node lab.mjs",
+    "matrix": "./matrix.sh"
+  },
+  "dependencies": {
+    "@uppy/core": "6.3.2",
+    "@uppy/tus": "6.0.1",
+    "browser-video-compression": "https://github.com/karuha-m/browser-video-compression/releases/download/v0.2.0/browser-video-compression-0.2.0.tgz"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "1.66.0"
+  }
+}
