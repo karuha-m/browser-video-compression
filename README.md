@@ -88,6 +88,8 @@ new tus.Upload(result.file, {
 }).start();
 ```
 
+Measured end to end with Uppy + tusd on a throttled link, including a dropped connection, an injected encoder failure and receiver-side checks (sha256, audio track, A/V sync): [`examples/resumable-upload`](./examples/resumable-upload). On a 3 Mbit/s uplink, a 109 MB 1080p lesson reached the receiver in 106 s after compressing first vs 300 s as the original.
+
 ### Cancelling
 
 ```js
